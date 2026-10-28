@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Club de Tenis Alzira — tenis, pádel, fútbol sala y gimnasio en Alzira, Valencia."
+    />
+    <title>Club de Tenis Alzira</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="#inicio">
+          <img
+            class="logo__img"
+            src="assets/images/logo.png"
+            alt="Escuela de Tenis Alzira"
+            width="48"
+            height="48"
+          />
+          <span class="logo__text">Club de Tenis Alzira</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menú"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Principal">
+          <ul class="site-nav__list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#instalaciones">Instalaciones</a></li>
+            <li><a href="#reservas">Reservas</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+            <li><a href="#escuela">Escuela</a></li>
+            <li>
+              <!-- PLACEHOLDER: Restaurant Vistoso URL -->
+              <a
+                href="https://vistosorestaurante.es"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Restaurante
+              </a>
+            </li>
+          </ul>
+          <div class="site-nav__actions">
+            <a
+              class="social-icon"
+              href="https://www.instagram.com/escuelaclubdetenisalzira/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram Escuela Club de Tenis Alzira"
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path
+                  fill="currentColor"
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0 1.441c-3.151 0-3.522.012-4.763.069-2.312.106-3.496 1.277-3.601 3.601-.057 1.242-.068 1.611-.068 4.762 0 3.15.011 3.52.068 4.762.105 2.32 1.287 3.496 3.601 3.601 1.241.058 1.612.069 4.763.069 3.15 0 3.52-.011 4.762-.069 2.319-.105 3.496-1.28 3.601-3.601.058-1.242.069-1.612.069-4.762 0-3.151-.011-3.52-.069-4.762-.105-2.317-1.284-3.495-3.601-3.601-1.242-.057-1.612-.068-4.762-.068zm0 2.914a5.482 5.482 0 1 1 0 10.964 5.482 5.482 0 0 1 0-10.964zm0 1.441a4.041 4.041 0 1 0 0 8.082 4.041 4.041 0 0 0 0-8.082zm6.406-2.89a1.28 1.28 0 1 1 0 2.56 1.28 1.28 0 0 1 0-2.56z"
+                />
+              </svg>
+            </a>
+            <a class="nav-login" href="#acceso">Acceder</a>
+            <a class="btn btn--terracotta btn--sm" href="#reservas">Reservar pista</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero" aria-label="Inicio">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="assets/images/hero-court.jpg"
+            alt=""
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">Alzira · Valencia · Desde 1970</p>
+          <h1 class="hero__title">Club de Tenis Alzira</h1>
+          <p class="hero__lead">
+            Descubre un espacio para practicar deporte, disfrutar con familia y amigos
+            y formar parte de una comunidad.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--forest" href="#reservas">Reservar pista</a>
+            <a class="btn btn--terracotta" href="#hazte-socio">Hazte socio</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="instalaciones" class="section section--facilities">
+        <div class="section__inner">
+          <header class="section__header reveal-up">
+            <h2>Instalaciones</h2>
+            <p>Todo lo que necesitas para entrenar, competir y disfrutar del club.</p>
+          </header>
+
+          <div class="facility-showcase reveal-stagger">
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/tennis-action.png"
+                alt="Jugadora de tenis en pista de tierra batida"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Pistas de tenis</h3>
+                <p>
+                  Cinco pistas para partidos, entrenamientos y escuela. Reserva por
+                  teléfono y ven a jugar.
+                </p>
+              </div>
+            </article>
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/padel.jpg"
+                alt="Pista de pádel del club"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Pádel</h3>
+                <p>
+                  Una pista de pádel disponible mediante reserva telefónica.
+                </p>
+              </div>
+            </article>
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/football.jpg"
+                alt="Campo de fútbol sala del club"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Fútbol sala</h3>
+                <p>
+                  Campo de fútbol 4 para partidos entre amigos o entrenos.
+                </p>
+              </div>
+            </article>
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/pool.jpg"
+                alt="Piscina exterior del club con vistas al valle"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Piscina exterior</h3>
+                <p>
+                  Abierta de junio a octubre. Ideal para refrescarte tras el partido
+                  con vistas a la Ribera.
+                </p>
+              </div>
+            </article>
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/gym.jpg"
+                alt="Gimnasio del club con material de entrenamiento"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Gimnasio</h3>
+                <p>Espacio de preparación física para socios del club.</p>
+              </div>
+            </article>
+            <article class="facility-feature reveal-up">
+              <img
+                src="assets/images/restaurant.jpg"
+                alt="Interior del Restaurante Vistoso"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <div class="facility-feature__body">
+                <h3>Restaurante Vistoso</h3>
+                <p>Come y comparte en el restaurante del club.</p>
+                <a
+                  class="text-link"
+                  href="https://vistosorestaurante.es"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar restaurante
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservas" class="section section--reservas">
+        <div class="section__inner">
+          <header class="section__header reveal-left">
+            <h2>Reservas</h2>
+            <p>
+              Disponemos de pistas y espacios para socios y visitantes. Para reservar,
+              llámanos y te confirmamos la disponibilidad.
+            </p>
+          </header>
+
+          <ul class="court-list reveal-stagger">
+            <li class="court-list__item reveal-scale">
+              <span class="court-list__count">5</span>
+              <span class="court-list__label">Pistas de tenis</span>
+            </li>
+            <li class="court-list__item reveal-scale">
+              <span class="court-list__count">1</span>
+              <span class="court-list__label">Pista de pádel</span>
+            </li>
+            <li class="court-list__item reveal-scale">
+              <span class="court-list__count">1</span>
+              <span class="court-list__label">Campo de fútbol sala</span>
+            </li>
+            <li class="court-list__item reveal-scale">
+              <span class="court-list__count">1</span>
+              <span class="court-list__label">Gimnasio</span>
+            </li>
+          </ul>
+
+          <div class="callout reveal-up">
+            <p class="callout__label">Reserva por teléfono</p>
+            <a class="callout__phone" href="tel:+34687800519">687 800 519</a>
+            <p class="callout__hint">
+              Horario orientativo de reservas: todos los días de 08:00 a 22:00.
+            </p>
+            <p class="callout__meta">
+              C/ Carameler, 5 (Partida Montealegre s/n) · Alzira 46600 Valencia<br />
+              <a href="mailto:info@clubdetenisalzira.com">info@clubdetenisalzira.com</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="equipo" class="section section--team">
+        <div class="section__inner section__inner--media">
+          <div class="team__media reveal-left">
+            <img
+              src="assets/images/coaches.jpg"
+              alt="Equipo técnico del Club de Tenis Alzira"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+          </div>
+          <div class="team__copy reveal-right">
+            <header class="section__header">
+              <h2>Equipo</h2>
+              <p>
+                Somos un equipo joven con mucha experiencia como jugadores y como
+                entrenadores. Acompañamos a personas de todas las edades y niveles,
+                desde iniciación hasta competición.
+              </p>
+            </header>
+          </div>
+        </div>
+      </section>
+
+      <section id="escuela" class="section section--school">
+        <div class="section__inner">
+          <header class="section__header reveal-up">
+            <h2>Escuela</h2>
+            <p>
+              La escuela de tenis del club ofrece formación entre semana y fines de
+              semana. Horarios y grupos se confirmarán con el club.
+            </p>
+          </header>
+          <div class="school-grid reveal-stagger">
+            <div class="school-block reveal-left">
+              <h3>Entre semana</h3>
+              <p>Horarios de escuela — PLACEHOLDER</p>
+            </div>
+            <div class="school-block reveal-right">
+              <h3>Fin de semana</h3>
+              <p>Horarios de escuela — PLACEHOLDER</p>
+            </div>
+          </div>
+          <a class="btn btn--forest reveal-up" href="#hazte-socio">Solicitar información</a>
+        </div>
+      </section>
+
+      <section id="hazte-socio" class="section section--membership">
+        <div class="section__inner section__inner--split">
+          <div class="membership__copy reveal-left">
+            <header class="section__header">
+              <h2>Hazte socio</h2>
+              <p>
+                Forma parte del club y disfruta de ventajas durante todo el año.
+                Condiciones provisionales — el club confirmará los detalles finales.
+              </p>
+            </header>
+            <p class="membership__price">
+              <span class="membership__amount">50 €</span>
+              <span class="membership__period">/ mes</span>
+              <span class="membership__note">(precio orientativo)</span>
+            </p>
+            <ul class="benefit-list">
+              <li>Reservas de tenis, pádel y fútbol con condiciones preferentes</li>
+              <li>Acceso al gimnasio durante todo el año</li>
+              <li>Acceso a la piscina en temporada de verano</li>
+            </ul>
+          </div>
+
+          <form class="interest-form reveal-right" id="membership-form" novalidate>
+            <h3 class="interest-form__title">Solicita información</h3>
+            <p class="interest-form__intro">
+              Déjanos tu contacto y te responderemos lo antes posible.
+            </p>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input
+                class="field__input"
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+                placeholder="tu@email.com"
+              />
+            </label>
+            <label class="field">
+              <span class="field__label">Teléfono</span>
+              <input
+                class="field__input"
+                type="tel"
+                name="phone"
+                autocomplete="tel"
+                required
+                placeholder="+34 600 000 000"
+              />
+            </label>
+            <label class="field field--honeypot" aria-hidden="true">
+              <span>Empresa</span>
+              <input type="text" name="company" tabindex="-1" autocomplete="off" />
+            </label>
+            <button class="btn btn--terracotta btn--block" type="submit">Enviar</button>
+            <p class="interest-form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="contacto" class="section section--contact">
+        <div class="section__inner">
+          <header class="section__header reveal-up">
+            <h2>Contacto</h2>
+            <p>Estamos en Alzira. Escríbenos o pásate por el club.</p>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-block reveal-left">
+              <div class="contact-brand">
+                <img
+                  class="contact-brand__logo"
+                  src="assets/images/logo.png"
+                  alt="Escuela de Tenis — Club de Tenis Alzira"
+                  width="72"
+                  height="72"
+                />
+                <h3>Datos del club</h3>
+              </div>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-list__label">Dirección</span>
+                  <span>
+                    C/ Carameler, 5 (Partida Montealegre s/n)<br />
+                    Alzira 46600 Valencia
+                  </span>
+                </li>
+                <li>
+                  <span class="contact-list__label">Teléfono</span>
+                  <a href="tel:+34687800519">687 800 519</a>
+                </li>
+                <li>
+                  <span class="contact-list__label">Email</span>
+                  <a href="mailto:info@clubdetenisalzira.com">info@clubdetenisalzira.com</a>
+                </li>
+                <li>
+                  <span class="contact-list__label">Cómo llegar</span>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&amp;query=C%2F+Carameler+5+Alzira+46600+Valencia"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Abrir en Google Maps
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-list__label">Instagram</span>
+                  <a
+                    class="contact-instagram"
+                    href="https://www.instagram.com/escuelaclubdetenisalzira/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                      <path
+                        fill="currentColor"
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0 1.441c-3.151 0-3.522.012-4.763.069-2.312.106-3.496 1.277-3.601 3.601-.057 1.242-.068 1.611-.068 4.762 0 3.15.011 3.52.068 4.762.105 2.32 1.287 3.496 3.601 3.601 1.241.058 1.612.069 4.763.069 3.15 0 3.52-.011 4.762-.069 2.319-.105 3.496-1.28 3.601-3.601.058-1.242.069-1.612.069-4.762 0-3.151-.011-3.52-.069-4.762-.105-2.317-1.284-3.495-3.601-3.601-1.242-.057-1.612-.068-4.762-.068zm0 2.914a5.482 5.482 0 1 1 0 10.964 5.482 5.482 0 0 1 0-10.964zm0 1.441a4.041 4.041 0 1 0 0 8.082 4.041 4.041 0 0 0 0-8.082zm6.406-2.89a1.28 1.28 0 1 1 0 2.56 1.28 1.28 0 0 1 0-2.56z"
+                      />
+                    </svg>
+                    @escuelaclubdetenisalzira
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="contact-block contact-block--note reveal-right">
+              <h3>Reservas</h3>
+              <p>
+                Para pistas y gimnasio, llama al teléfono de reservas. Te confirmamos
+                hueco y condiciones en el momento.
+              </p>
+              <a class="btn btn--forest" href="tel:+34687800519">Llamar ahora</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__brand">Club de Tenis Alzira</p>
+        <p class="site-footer__meta">
+          Alzira · Valencia · Desde 1970
+        </p>
+        <p class="site-footer__links">
+          <a
+            href="https://www.instagram.com/escuelaclubdetenisalzira/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <a href="https://vistosorestaurante.es" target="_blank" rel="noopener noreferrer">Restaurante Vistoso</a>
+        </p>
+      </div>
+    </footer>
+
+    <div id="access-toast" class="toast" role="status" aria-live="polite" hidden>
+      El acceso de socios llegará en una próxima fase.
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
