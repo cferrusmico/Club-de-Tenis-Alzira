@@ -1,12 +1,12 @@
 /**
  * Club de Tenis Alzira — Phase 1 interactions
  *
- * PLACEHOLDER: replace MEMBERSHIP_EMAIL with the club address when available.
+ * Membership enquiries are sent to this address for now.
  */
 (function () {
   "use strict";
 
-  const MEMBERSHIP_EMAIL = "info@clubdetenisalzira.com";
+  const MEMBERSHIP_EMAIL = "cferrusmico@gmail.com";
 
   const navToggle = document.querySelector(".nav-toggle");
   const siteNav = document.querySelector(".site-nav");

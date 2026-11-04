@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
@@ -217,44 +217,67 @@
 
       <section id="reservas" class="section section--reservas">
         <div class="section__inner">
-          <header class="section__header reveal-left">
-            <h2>Reservas</h2>
-            <p>
-              Disponemos de pistas y espacios para socios y visitantes. Para reservar,
-              llámanos y te confirmamos la disponibilidad.
-            </p>
-          </header>
+          <article class="booking-card reveal-up">
+            <header class="section__header">
+              <h2>Reservas</h2>
+              <p>Elige la pista y reserva por teléfono, email o WhatsApp.</p>
+            </header>
 
-          <ul class="court-list reveal-stagger">
-            <li class="court-list__item reveal-scale">
-              <span class="court-list__count">5</span>
-              <span class="court-list__label">Pistas de tenis</span>
-            </li>
-            <li class="court-list__item reveal-scale">
-              <span class="court-list__count">1</span>
-              <span class="court-list__label">Pista de pádel</span>
-            </li>
-            <li class="court-list__item reveal-scale">
-              <span class="court-list__count">1</span>
-              <span class="court-list__label">Campo de fútbol sala</span>
-            </li>
-            <li class="court-list__item reveal-scale">
-              <span class="court-list__count">1</span>
-              <span class="court-list__label">Gimnasio</span>
-            </li>
-          </ul>
+            <div class="booking-sports reveal-stagger">
+              <article class="booking-sport reveal-up">
+                <img
+                  src="assets/images/hero-court.jpg"
+                  alt="Pista de tenis del club"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <h3>Tenis</h3>
+              </article>
+              <article class="booking-sport reveal-up">
+                <img
+                  src="assets/images/padel.jpg"
+                  alt="Pista de pádel del club"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <h3>Pádel</h3>
+              </article>
+              <article class="booking-sport reveal-up">
+                <img
+                  src="assets/images/football.jpg"
+                  alt="Campo de fútbol del club"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <h3>Fútbol</h3>
+              </article>
+            </div>
 
-          <div class="callout reveal-up">
-            <p class="callout__label">Reserva por teléfono</p>
-            <a class="callout__phone" href="tel:+34687800519">687 800 519</a>
-            <p class="callout__hint">
-              Horario orientativo de reservas: todos los días de 08:00 a 22:00.
-            </p>
-            <p class="callout__meta">
-              C/ Carameler, 5 (Partida Montealegre s/n) · Alzira 46600 Valencia<br />
-              <a href="mailto:info@clubdetenisalzira.com">info@clubdetenisalzira.com</a>
-            </p>
-          </div>
+            <div class="booking-contact">
+              <p>Si quieres reservar, llámanos, escríbenos o abre un chat de WhatsApp.</p>
+              <div class="booking-contact__actions">
+                <a href="tel:+34610964442">+34 610 964 442</a>
+                <a href="mailto:cferrusmico@gmail.com">cferrusmico@gmail.com</a>
+                <a
+                  class="booking-whatsapp"
+                  href="https://wa.me/34610964442?text=Hola%2C%20quiero%20reservar%20una%20pista"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Reservar por WhatsApp"
+                >
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path
+                      fill="currentColor"
+                      d="M20.5 3.5A11 11 0 0 0 2.1 16.8L1 23l6.4-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.8.6.6-3.7-.2-.3A9 9 0 1 1 12 21zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.2-.3a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 15 15 0 0 0 1.5.6 3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -397,7 +420,7 @@
                 </li>
                 <li>
                   <span class="contact-list__label">Email</span>
-                  <a href="mailto:info@clubdetenisalzira.com">info@clubdetenisalzira.com</a>
+                  <a href="mailto:cferrusmico@gmail.com">cferrusmico@gmail.com</a>
                 </li>
                 <li>
                   <span class="contact-list__label">Cómo llegar</span>
