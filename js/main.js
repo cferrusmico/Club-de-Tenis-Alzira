@@ -47,10 +47,16 @@
 
   function onScrollHeader() {
     if (!siteHeader) return;
-    siteHeader.classList.toggle("is-scrolled", window.scrollY > 12);
+    const hero = document.querySelector(".hero");
+    const headerHeight = siteHeader.offsetHeight;
+    const threshold = hero
+      ? hero.offsetTop + hero.offsetHeight - headerHeight
+      : headerHeight;
+    siteHeader.classList.toggle("is-scrolled", window.scrollY > threshold);
   }
 
   window.addEventListener("scroll", onScrollHeader, { passive: true });
+  window.addEventListener("resize", onScrollHeader);
   onScrollHeader();
 
   function showAccessToast() {
